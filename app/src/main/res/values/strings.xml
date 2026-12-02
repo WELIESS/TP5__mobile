@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Calcul d\'IMC</string>
+    <string name="titre">Calcul d\'IMC</string>
+    <string name="hint_prenom">Prénom</string>
+    <string name="hint_poids">Poids (Kg)</string>
+    <string name="hint_taille">Taille (m)</string>
+    <string name="homme">Homme</string>
+    <string name="femme">Femme</string>
+    <string name="calculer">CALCULER</string>
+    <string name="retour">Retour</string>
+    <string name="appeler">Appeler 123</string>
+</resources>
